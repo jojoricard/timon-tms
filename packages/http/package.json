@@ -9,10 +9,10 @@
     "typecheck": "tsc -p ."
   },
   "dependencies": {
-    "@hono/zod-openapi": "1.6.3",
+    "@hono/zod-openapi": "1.6.4",
     "@timon/app": "workspace:*",
     "@timon/domain": "workspace:*",
-    "hono": "4.13.13",
-    "zod": "4.6.5"
+    "hono": "4.13.23",
+    "zod": "4.6.7"
   }
 }
