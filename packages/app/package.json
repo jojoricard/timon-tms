@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@timon/domain": "workspace:*",
-    "papaparse": "5.7.0"
+    "papaparse": "5.7.2"
   },
   "devDependencies": {
-    "@types/papaparse": "5.5.2"
+    "@types/papaparse": "5.5.3"
   }
 }
